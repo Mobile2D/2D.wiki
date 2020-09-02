@@ -8,5 +8,5 @@ Basic 2D Game developed in Unity Engine targeting mobile platforms
 - 2D with Sprite Animation
 
 ### IDEAS
-- Harvest Moon
+- Rune Factory
 
