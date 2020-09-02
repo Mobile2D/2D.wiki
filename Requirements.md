@@ -6,3 +6,7 @@ Basic 2D Game developed in Unity Engine targeting mobile platforms
 ### Basic Information
 - Not an MMORPG
 - 2D with Sprite Animation
+
+### IDEAS
+- Harvest Moon
+
