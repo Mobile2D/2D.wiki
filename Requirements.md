@@ -10,3 +10,6 @@ Basic 2D Game developed in Unity Engine targeting mobile platforms
 ### IDEAS
 - Rune Factory
 
+### Tech Stack
+- Unity Version 2020.1.4
+
